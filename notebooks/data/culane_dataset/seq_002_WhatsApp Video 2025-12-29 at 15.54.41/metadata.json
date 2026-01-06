@@ -1,0 +1,11 @@
+{
+  "sequence_name": "seq_002_WhatsApp Video 2025-12-29 at 15.54.41",
+  "video_path": "..\\data\\raw\\WhatsApp Video 2025-12-29 at 15.54.41.mp4",
+  "total_frames": 3147,
+  "frames_processed": 3147,
+  "frames_saved": 72,
+  "frames_skipped": 243,
+  "fps": 29.96094065696368,
+  "frame_skip": 10,
+  "min_confidence": 0.6
+}
